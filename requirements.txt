@@ -1,0 +1,6 @@
+requests
+python-chess
+Pillow
+imageio
+imageio-ffmpeg
+numpy

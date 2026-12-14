@@ -1,0 +1,26 @@
+@'
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+
+# Local data
+games.json
+best_games.json
+analyzed_games.json
+last_search.json
+selected_game.json
+video_history.json
+
+# Obsolete scripts
+analyze_games.py
+chess_games.py
+select_games.py
+
+# Environment and temporary files
+.env
+.env.*
+*.tmp
+'@ | Set-Content -Encoding utf8 .gitignore
